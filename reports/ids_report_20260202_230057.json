@@ -1,0 +1,8 @@
+[
+    {
+        "ip": "8.8.8.8",
+        "attempts": 4,
+        "severity": "HIGH",
+        "type": "BRUTE_FORCE"
+    }
+]

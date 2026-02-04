@@ -1,0 +1,14 @@
+[
+    {
+        "ip": "9.9.9.9",
+        "attempts": 6,
+        "severity": "HIGH",
+        "type": "BRUTE_FORCE"
+    },
+    {
+        "ip": "5.5.5.5",
+        "attempts": 4,
+        "severity": "HIGH",
+        "type": "BRUTE_FORCE"
+    }
+]

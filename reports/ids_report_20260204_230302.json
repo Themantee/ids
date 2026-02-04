@@ -1,0 +1,17 @@
+{
+    "generated_at": "20260204_230302",
+    "alerts": [
+        {
+            "type": "BRUTE_FORCE",
+            "ip": "6.6.6.6",
+            "attempts": 5,
+            "window_seconds": 60,
+            "severity": "MEDIUM",
+            "mitre": {
+                "tactic": "Credential Access",
+                "technique": "Brute Force",
+                "id": "T1110"
+            }
+        }
+    ]
+}
